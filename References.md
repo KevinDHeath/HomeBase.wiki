@@ -5,7 +5,6 @@ This page provides references used in project development.
 - [Bulma: the modern CSS framework](https://bulma.io/)
 - [Markdown Basics](https://www.markdownguide.org/cheat-sheet/)
 - [Markdown Supported Languages](https://github.com/jincheng9/markdown_supported_languages)
-- [Markdown Emojis](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md) :high_brightness:
 
 ## Git and GitHub repositories
 - [Git Reference](https://git-scm.com/docs)
@@ -17,7 +16,6 @@ This page provides references used in project development.
 - [Create a NuGet package using MSBuild](https://learn.microsoft.com/en-us/nuget/create-packages/creating-a-package-msbuild)
 - [NuGet pack and restore as MSBuild targets](https://learn.microsoft.com/en-us/nuget/reference/msbuild-targets#pack-target)
 - [nuget.config Reference](https://learn.microsoft.com/en-us/nuget/reference/nuget-config-file)
-- [Central Package Management (CPM)](https://learn.microsoft.com/en-us/nuget/consume-packages/central-package-management) :high_brightness:
 - [Signed packages](https://learn.microsoft.com/en-us/nuget/reference/signed-packages-reference)
 - [Managing the global packages, cache, and temp folders](https://learn.microsoft.com/en-us/nuget/consume-packages/managing-the-global-packages-and-cache-folders)
 - [Overview of NuGet.org](https://learn.microsoft.com/en-us/nuget/nuget-org/overview-nuget-org)
@@ -69,7 +67,6 @@ This page provides references used in project development.
 - [Visual Studio 17.8 for .NET 8](https://devblogs.microsoft.com/visualstudio/visual-studio-17-8-now-available/)
 - [Install Visual Studio versions side-by-side](https://learn.microsoft.com/en-us/visualstudio/install/install-visual-studio-versions-side-by-side)
 - [Create portable, custom editor settings with EditorConfig](https://learn.microsoft.com/en-us/visualstudio/ide/create-portable-custom-editor-options)
-- [Customize the build by folder](https://learn.microsoft.com/en-us/visualstudio/msbuild/customize-by-directory) :high_brightness:
 - [Use environment variables in a build](https://learn.microsoft.com/en-us/visualstudio/msbuild/how-to-use-environment-variables-in-a-build)
 - [SQL Server Express LocalDB](https://learn.microsoft.com/en-us/sql/database-engine/configure-windows/sql-server-express-localdb)
 - [SqlLocalDB utility](https://learn.microsoft.com/en-us/sql/tools/sqllocaldb-utility)
