@@ -2,8 +2,9 @@ This page provides references used in project development.
 
 # References
 - [Cascading Style Sheets](https://developer.mozilla.org/en-US/docs/Web/CSS)
-- [Bulma: the modern CSS framework](https://bulma.io/)
+- [Bulma: The modern CSS framework](https://bulma.io/)
 - [Markdown Basics](https://www.markdownguide.org/cheat-sheet/)
+- [Markdown Emojis](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md) :high_brightness:
 - [Markdown Supported Languages](https://github.com/jincheng9/markdown_supported_languages)
 
 ## Git and GitHub repositories
