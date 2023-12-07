@@ -18,7 +18,7 @@ This page provides details of the software used for My Projects.
   - [Sandcastle Help File Builder (VS2022 and Later)](https://github.com/EWSoftware/SHFB/releases) 2023.7.8.0\
     _Requires [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_mscomp.html) to build .chm files_
   - [Visual Studio Spell Checker](https://github.com/EWSoftware/VSSpellChecker/releases) _(May 16, 2023)_
-- [Code](https://code.visualstudio.com/download) 1.84 _(October 2023)_\
+- [Code](https://code.visualstudio.com/download) 1.85 _(November 2023)_\
   Extensions:
   - [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
   - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
