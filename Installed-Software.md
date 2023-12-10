@@ -16,7 +16,7 @@ This page provides details of the software used for My Projects.
   - [HeatWave for Visual Studio 2022](https://marketplace.visualstudio.com/items?itemName=FireGiant.FireGiantHeatWaveDev17)
   - [Markdown Editor V2](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.MarkdownEditor2) _(July 17, 2023)_
   - [Sandcastle Help File Builder (VS2022 and Later)](https://github.com/EWSoftware/SHFB/releases) 2023.7.8.0\
-    _Requires [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_mscomp.html) to build .chm files_
+    _Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_mscomp.html) to build .chm files_
   - [Visual Studio Spell Checker](https://github.com/EWSoftware/VSSpellChecker/releases) _(May 16, 2023)_
 - [Code](https://code.visualstudio.com/download) 1.85 _(November 2023)_\
   Extensions:
@@ -32,4 +32,4 @@ This page provides details of the software used for My Projects.
   - [NuGet Package Manager GUI](https://marketplace.visualstudio.com/items?itemName=aliasadidev.nugetpackagemanagergui)
   - [Open Browser (Preview)](https://marketplace.visualstudio.com/items?itemName=Wscats.cors-browser)
   - [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
-  - [Markdown Emoji](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-emoji) :high_brightness:
+  - [Markdown Emoji](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-emoji)

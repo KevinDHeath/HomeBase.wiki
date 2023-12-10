@@ -89,4 +89,4 @@ This page provides references used in project development.
 - [Flat Icons](https://www.flaticon.com/)
 - [Business Logos](https://www.brandcrowd.com/maker)
 - [Show metrics for NuGet/GitHub](https://shields.io/badges/nuget)
-- [YAML Validator](https://www.yamllint.com/) :high_brightness:
+- [YAML Validator](https://www.yamllint.com/)
