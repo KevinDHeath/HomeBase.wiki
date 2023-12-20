@@ -83,6 +83,13 @@ This page provides references used in project development.
 - [Presentation Styles](https://ewsoftware.github.io/SHFB/html/0dc360c6-16af-44e6-bf0e-ad922d5c733e.htm)
 - [Replacing Stock Presentation Style Content](https://ewsoftware.github.io/SHFB/html/77d2d693-db84-4ae3-a84c-e33c71f92e9a.htm)
 
+## WiX Installer Toolset
+- [WiX Toolset Documentation](https://wixtoolset.org/docs/)
+- [WiX Toolset Repository](https://github.com/wixtoolset)
+- [WiX Toolset v4 Tutorial](https://www.firegiant.com/docs/wix/tutorial/)
+- [Deployment Dojo Episodes - Season 1](https://www.youtube.com/playlist?list=PLDlzbQXIs18slmqmdlS10_de_Cps-QRg6) <sub><sup>(YouTube)</sup></sub>
+- [GitHub repository for the Deployment Dojo](https://github.com/DeploymentDojo/BeltTest)
+
 ## Tools
 - [RegEx testing](https://regex101.com/)
 - [Image Converter](https://cloudconvert.com/image-converter)
