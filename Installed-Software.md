@@ -9,7 +9,7 @@ This page provides details of the software used for My Projects.
 
 ## SQL Server
 - [2020 Developer x64](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) 16.0 _(October 29, 2023)_
-- [Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) 19.2 _(November 13, 2023)_
+- [Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) 19.3 _(January 10, 2024)_
 
 ## Visual Studio
 - [Professional 2022 64-bit](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes) 17.8.4 _(January 9, 2024)_\
