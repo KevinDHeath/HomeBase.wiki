@@ -82,6 +82,7 @@ This page provides references used in project development.
 - [Creating Custom Components](https://ewsoftware.github.io/SHFB/html/c8258d52-6664-4e96-86cd-6f75a854a69c.htm)
 - [Presentation Styles](https://ewsoftware.github.io/SHFB/html/0dc360c6-16af-44e6-bf0e-ad922d5c733e.htm)
 - [Replacing Stock Presentation Style Content](https://ewsoftware.github.io/SHFB/html/77d2d693-db84-4ae3-a84c-e33c71f92e9a.htm)
+- [Recommended XML tags for C# documentation comments](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/xmldoc/recommended-tags)
 
 ## WiX Installer Toolset
 - [WiX Toolset Documentation](https://wixtoolset.org/docs/) :high_brightness:
