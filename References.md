@@ -93,6 +93,7 @@ This page provides references used in project development.
 
 ## Tools
 - [RegEx testing](https://regex101.com/)
+- [Simple HTTP Request & Response Service](https://httpbin.org/)
 - [Image Converter](https://cloudconvert.com/image-converter)
 - [Flat Icons](https://www.flaticon.com/)
 - [Business Logos](https://www.brandcrowd.com/maker)
