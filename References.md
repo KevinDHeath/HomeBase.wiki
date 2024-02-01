@@ -4,14 +4,14 @@ This page provides references used in project development.
 - [Cascading Style Sheets](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [Bulma: The modern CSS framework](https://bulma.io/)
 - [Markdown Basics](https://www.markdownguide.org/cheat-sheet/)
-- [Markdown Emojis](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md) :high_brightness:
+- [Markdown Emojis](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
 - [Markdown Supported Languages](https://github.com/jincheng9/markdown_supported_languages)
 
 ## Git and GitHub repositories
 - [Git Reference](https://git-scm.com/docs)
 - [Creating and managing repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories)
 - [Adding or editing wiki pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
-- [Adding a workflow status badge](https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/adding-a-workflow-status-badge) :high_brightness:
+- [Adding a workflow status badge](https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/adding-a-workflow-status-badge)
 
 ## NuGet package management
 - [Create a NuGet package using MSBuild](https://learn.microsoft.com/en-us/nuget/create-packages/creating-a-package-msbuild)
@@ -85,15 +85,15 @@ This page provides references used in project development.
 - [Recommended XML tags for C# documentation comments](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/xmldoc/recommended-tags)
 
 ## WiX Installer Toolset
-- [WiX Toolset Documentation](https://wixtoolset.org/docs/) :high_brightness:
-- [WiX Toolset Repository](https://github.com/wixtoolset) :high_brightness:
-- [WiX Toolset v4 Tutorial](https://www.firegiant.com/docs/wix/tutorial/) :high_brightness:
-- [Deployment Dojo Episodes - Season 1](https://www.youtube.com/playlist?list=PLDlzbQXIs18slmqmdlS10_de_Cps-QRg6) <sub><sup>(YouTube)</sup></sub> :high_brightness:
-- [GitHub repository for the Deployment Dojo](https://github.com/DeploymentDojo/BeltTest) :high_brightness:
+- [WiX Toolset Documentation](https://wixtoolset.org/docs/)
+- [WiX Toolset Repository](https://github.com/wixtoolset)
+- [WiX Toolset v4 Tutorial](https://www.firegiant.com/docs/wix/tutorial/)
+- [Deployment Dojo Episodes - Season 1](https://www.youtube.com/playlist?list=PLDlzbQXIs18slmqmdlS10_de_Cps-QRg6) <sub><sup>(YouTube)</sup></sub>
+- [GitHub repository for the Deployment Dojo](https://github.com/DeploymentDojo/BeltTest)
 
 ## Tools
 - [RegEx testing](https://regex101.com/)
-- [Simple HTTP Request & Response Service](https://httpbin.org/)
+- [Simple HTTP Request & Response Service](https://httpbin.org/) :high_brightness:
 - [Image Converter](https://cloudconvert.com/image-converter)
 - [Flat Icons](https://www.flaticon.com/)
 - [Business Logos](https://www.brandcrowd.com/maker)
