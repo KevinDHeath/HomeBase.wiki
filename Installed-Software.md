@@ -12,7 +12,7 @@ This page provides details of the software used for My Projects.
 - [Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) 19.3 _(January 10, 2024)_
 
 ## Visual Studio
-- [Professional 2022 64-bit](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes) 17.8.6 _(January 30, 2024)_\
+- [Professional 2022 64-bit](https://docs.microsoft.com/en-us/visualstudio/releases/2022/release-notes) 17.8.7 _(February 13, 2024)_\
   Workloads: ASP.NET and web development, .NET desktop development, Data storage and processing\
   Extensions:
   - [File Differ](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.FileDiffer)
