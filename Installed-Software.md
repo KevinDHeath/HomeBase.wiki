@@ -4,7 +4,7 @@ This page provides details of the software used during development.
 - [Git for Windows 64-bit](https://git-scm.com/) - 2.43.0 _(November 20, 2023)_
 - [ILSpy](https://github.com/icsharpcode/ILSpy) - 8.2.0 _(November 6, 2023)_
 - [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer) - 6.0.64 _(August 22, 2022)_
-- [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB/wiki) - 2023.7.8.0 _(July 8, 2023)_
+- [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB/wiki) - 2024.2.18.0 _(February 20, 2024)_ :high_brightness:
 - [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio) - 3.4.4 _(December 9, 2023)_
 - [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 4.0.2 _(August 30, 2023)_
 
@@ -23,10 +23,10 @@ Workloads: ASP.NET and web development, .NET desktop development, Data storage a
 I have the following extensions installed:
 - [File Differ](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.FileDiffer)
 - [HeatWave for Visual Studio 2022](https://marketplace.visualstudio.com/items?itemName=FireGiant.FireGiantHeatWaveDev17)
-- [Markdown Editor V2](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.MarkdownEditor2) _(July 17, 2023)_
-- [Sandcastle Help File Builder (VS2022 and Later)](https://ewsoftware.github.io/SHFB/html/b128ad2a-787e-48c7-b946-f6953080c386.htm) 2023.7.8.0\
+- [Markdown Editor V2](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.MarkdownEditor2)
+- [Sandcastle Help File Builder (VS2022 and Later)](https://ewsoftware.github.io/SHFB/html/b128ad2a-787e-48c7-b946-f6953080c386.htm) _(February 20, 2024)_\
 _Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_mscomp.html) to build .chm files_
-- [Visual Studio Spell Checker](https://github.com/EWSoftware/VSSpellChecker/releases) _(May 16, 2023)_
+- [Visual Studio Spell Checker](https://github.com/EWSoftware/VSSpellChecker/releases)
 
 </details>
 
