@@ -1,5 +1,8 @@
 This page provides information about my development environment.
 
+[github markdown emoji](github-emojis.md)
+
+
 ## Packages
 [NuGet packages](https://www.nuget.org/packages?q=owner:KevinDHeath)\
 [Documentation for .NET Helper packages](https://kevindheath.github.io/nuget)\
