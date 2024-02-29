@@ -13,3 +13,4 @@ for more information.
 - [actions/setup-dotnet](https://github.com/actions/setup-dotnet)
 - [actions/upload-artifact](https://github.com/actions/upload-artifact)
 - [tj-actions/branch-name](https://github.com/tj-actions/branch-names)
+- [danielpalme/ReportGenerator-GitHub-Action](https://github.com/marketplace/actions/reportgenerator)

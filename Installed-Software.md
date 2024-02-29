@@ -30,9 +30,9 @@ _Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_ms
 
 </details>
 
-<details><summary>Code - 1.86.2</summary>
+<details><summary>Code - 1.87.0</summary>
 
-Last update: _February 15, 2024_
+Last update: _February 28, 2024_
 
 I have the following extensions installed:
 - [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
@@ -48,5 +48,6 @@ I have the following extensions installed:
 - [Open Browser (Preview)](https://marketplace.visualstudio.com/items?itemName=Wscats.cors-browser)
 - [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 - [Markdown Emoji](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-emoji)
+- [GitHub Actions](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions)
 
 </details>
