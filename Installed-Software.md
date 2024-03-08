@@ -5,8 +5,8 @@ This page provides details of the software used during development.
 - [ILSpy](https://github.com/icsharpcode/ILSpy) - 8.2.0 _(November 6, 2023)_
 - [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer) - 6.0.64 _(August 22, 2022)_
 - [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB/wiki) - 2024.2.18.0 _(February 20, 2024)_ :high_brightness:
-- [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio) - 3.4.4 _(December 9, 2023)_
-- [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 4.0.2 _(August 30, 2023)_
+- [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio) - 3.4.4 _(April 6, 2023)_
+- [WiX Toolset](https://wixtoolset.org/docs/releasenotes/) - 4.0.4 _(February 6, 2024)_ :high_brightness:
 
 ## SQL Server
 - [2020 Developer x64](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) - 16.0 _(October 29, 2023)_
@@ -20,7 +20,7 @@ This page provides details of the software used during development.
 Last update: _February 27, 2024_\
 Workloads: ASP.NET and web development, .NET desktop development, Data storage and processing
 
-I have the following extensions installed:
+The following extensions are installed:
 - [File Differ](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.FileDiffer)
 - [HeatWave for Visual Studio 2022](https://marketplace.visualstudio.com/items?itemName=FireGiant.FireGiantHeatWaveDev17)
 - [Markdown Editor V2](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.MarkdownEditor2)
@@ -34,7 +34,7 @@ _Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_ms
 
 Last update: _February 28, 2024_
 
-I have the following extensions installed:
+The following extensions are installed:
 - [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
 - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
 - [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
@@ -48,6 +48,6 @@ I have the following extensions installed:
 - [Open Browser (Preview)](https://marketplace.visualstudio.com/items?itemName=Wscats.cors-browser)
 - [Bookmarks](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
 - [Markdown Emoji](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-emoji)
-- [GitHub Actions](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions)
+- [GitHub Actions](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions) :high_brightness:
 
 </details>
