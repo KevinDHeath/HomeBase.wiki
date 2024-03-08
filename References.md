@@ -1,6 +1,5 @@
 This page provides references used in project development.
 
-# References
 - [Cascading Style Sheets](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [Bulma: The modern CSS framework](https://bulma.io/)
 - [Markdown Basics](https://www.markdownguide.org/cheat-sheet/)
