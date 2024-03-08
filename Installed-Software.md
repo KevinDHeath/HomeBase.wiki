@@ -1,6 +1,6 @@
 This page provides details of the software used during development.
 
-# Tools
+## Tools
 - [Git for Windows 64-bit](https://git-scm.com/) - 2.43.0 _(November 20, 2023)_
 - [ILSpy](https://github.com/icsharpcode/ILSpy) - 8.2.0 _(November 6, 2023)_
 - [NuGet Package Explorer](https://github.com/NuGetPackageExplorer/NuGetPackageExplorer) - 6.0.64 _(August 22, 2022)_
