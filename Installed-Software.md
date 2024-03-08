@@ -30,9 +30,9 @@ _Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_ms
 
 </details>
 
-<details><summary>Code - 1.87.0</summary>
+<details><summary>Code - 1.87.1</summary>
 
-Last update: _February 28, 2024_
+Last update: _March 8, 2024_
 
 The following extensions are installed:
 - [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
