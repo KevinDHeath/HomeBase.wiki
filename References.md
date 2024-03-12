@@ -10,6 +10,7 @@ This page provides references used in project development.
 - [Git Reference](https://git-scm.com/docs)
 - [Creating and managing repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories)
 - [Adding or editing wiki pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
+- [Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
 - [Adding a workflow status badge](https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/adding-a-workflow-status-badge)
 
 ## NuGet package management

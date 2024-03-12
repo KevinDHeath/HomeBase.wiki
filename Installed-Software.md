@@ -15,9 +15,9 @@ This page provides details of the software used during development.
 ## Visual Studio
 [Downloads](https://visualstudio.microsoft.com/downloads/)
 
-<details><summary>Professional 2022 64-bit - 17.9.2</summary>
+<details><summary>Professional 2022 64-bit - 17.9.3</summary>
 
-Last update: _February 27, 2024_\
+Last update: _March 12, 2024_\
 Workloads: ASP.NET and web development, .NET desktop development, Data storage and processing
 
 The following extensions are installed:
