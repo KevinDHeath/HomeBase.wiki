@@ -49,5 +49,6 @@ The following extensions are installed:
 - [Markdown Emoji](https://marketplace.visualstudio.com/items?itemName=bierner.markdown-emoji)
 - [Open Browser](https://marketplace.visualstudio.com/items?itemName=Wscats.cors-browser)
 - [PowerShell](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
+- [Rest Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client) :high_brightness:
 
 </details>
