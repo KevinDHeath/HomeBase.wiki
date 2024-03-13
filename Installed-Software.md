@@ -30,9 +30,9 @@ _Needs [Microsoft HTML Help Workshop](https://www.helpandmanual.com/downloads_ms
 
 </details>
 
-<details><summary>Code - 1.87.1</summary>
+<details><summary>Code - 1.87.2</summary>
 
-Last update: _March 8, 2024_
+Last update: _March 13, 2024_
 
 The following extensions are installed:
 - [.NET Core User Secrets](https://marketplace.visualstudio.com/items?itemName=adrianwilczynski.user-secrets)
