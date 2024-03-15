@@ -13,7 +13,8 @@ This page provides references used in project development.
 - [Learn GitHub Actions](https://docs.github.com/en/actions/learn-github-actions)
 - [Adding a workflow status badge](https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/adding-a-workflow-status-badge)
 - [Commit Activity badges](https://shields.io/badges/git-hub-commit-activity)
-- [Workflow Status badges](https://shields.io/badges/git-hub-actions-workflow-status)
+- [Issues or Pull Requests badges](https://shields.io/badges/git-hub-issues-or-pull-requests)
+- [Actions Workflow Status badges](https://shields.io/badges/git-hub-actions-workflow-status)
 
 ## NuGet package management
 - [Create a NuGet package using MSBuild](https://learn.microsoft.com/en-us/nuget/create-packages/creating-a-package-msbuild)
