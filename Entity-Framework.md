@@ -1,9 +1,10 @@
-[.NET CLI overview](https://learn.microsoft.com/en-us/dotnet/core/tools/)\
-[How to manage .NET tools](https://learn.microsoft.com/en-us/dotnet/core/tools/global-tools)\
 [Entity Framework Core tools reference](https://learn.microsoft.com/en-us/ef/core/cli/dotnet)
 
 In Windows explorer select the folder to execute the commands in and press `CTRL right mouse` button > `Open in Terminal`\
 This starts a `PowerShell` session in that folder.
+
+To install or update the [Entity Framework Core tools](https://www.nuget.org/packages/dotnet-ef) package as a global .NET tool
+use the following `powershell` commands:
 
 ```powershell
 dotnet tool list --global
@@ -18,6 +19,7 @@ dotnet-ef dbcontext scaffold --help
 dotnet-ef migrations --help
 ```
 
+To create a migration:
 ```powershell
 cd [EFCore\Database.Full]
 dotnet-ef migrations add InitialCreate
@@ -26,28 +28,32 @@ dotnet-ef database update
 dotnet-ef migrations remove
 ```
 
-## Change Tracking in EF Core
+<details><summary>Change Tracking</summary>
+
 ```cs
 _context.ChangeTracker.DetectChanges()
 _context.ChangeTracker.DebugView.LongView // (or ShortView)
 ```
 
-## Database Migration Notes
-- [Migrations Overview](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations)
-- [Creating and Configuring a Model](https://learn.microsoft.com/en-us/ef/core/modeling/)
-- [Code First Migrations with an existing database](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/migrations/existing-database)
-- [Code First Data Annotations](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations)
-- [Understanding Migrations, Snapshots, and Synchronization](https://ardalis.com/entity-framework-core-understanding-migrations-snapshots-synchronization/)
+</details>
 
-Steps needed to have a .NET Console Application read secrets.json in Visual Studio\
-https://stackoverflow.com/questions/74044350/steps-needed-to-have-a-net-console-application-read-secrets-json-in-visual-stud
+<details><summary>Database migration</summary>
+
+[Migrations Overview](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations)\
+[Creating and Configuring a Model](https://learn.microsoft.com/en-us/ef/core/modeling/)\
+[Code First Migrations with an existing database](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/migrations/existing-database)\
+[Code First Data Annotations](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations)\
+[Understanding Migrations, Snapshots, and Synchronization](https://ardalis.com/entity-framework-core-understanding-migrations-snapshots-synchronization/)
 
 You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see
 [Scaffolding (Reverse Engineering)](https://learn.microsoft.com/en-us/ef/core/managing-schemas/scaffolding)
 ```powershell
 PM> dotnet-ef dbcontext scaffold "Server=localhost;Database=CommonData;Trusted_Connection=true;TrustServerCertificate=true;" Microsoft.EntityFrameworkCore.SqlServer --context-dir Data --output-dir Models
 ```
-## Packages Upgrade
+
+</details>
+
+<details><summary>Packages Upgrade</summary>
 
 Microsoft.EntityFrameworkCore 8.0.3 - update
 ```
@@ -119,3 +125,5 @@ Microsoft.EntityFrameworkCore.SqlServer 8.0.3 - update
  Microsoft.Data.SqlClient (>= 5.1.5)
  Microsoft.EntityFrameworkCore.Relational (>= 8.0.3)
 ```
+
+</details>
