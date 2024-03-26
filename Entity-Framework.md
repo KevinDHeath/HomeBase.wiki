@@ -1,0 +1,121 @@
+[.NET CLI overview](https://learn.microsoft.com/en-us/dotnet/core/tools/)\
+[How to manage .NET tools](https://learn.microsoft.com/en-us/dotnet/core/tools/global-tools)\
+[Entity Framework Core tools reference](https://learn.microsoft.com/en-us/ef/core/cli/dotnet)
+
+In Windows explorer select the folder to execute the commands in and press `CTRL right mouse` button > `Open in Terminal`\
+This starts a `PowerShell` session in that folder.
+
+```powershell
+dotnet tool list --global
+dotnet tool install --global dotnet-ef
+--or--
+dotnet tool update --global dotnet-ef
+
+dotnet ef -help
+dotnet-ef database --help
+dotnet-ef dbcontext --help
+dotnet-ef dbcontext scaffold --help
+dotnet-ef migrations --help
+```
+
+```powershell
+cd [EFCore\Database.Full]
+dotnet-ef migrations add InitialCreate
+dotnet-ef database update
+--or--
+dotnet-ef migrations remove
+```
+
+## Change Tracking in EF Core
+```cs
+_context.ChangeTracker.DetectChanges()
+_context.ChangeTracker.DebugView.LongView // (or ShortView)
+```
+
+## Database Migration Notes
+- [Migrations Overview](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations)
+- [Creating and Configuring a Model](https://learn.microsoft.com/en-us/ef/core/modeling/)
+- [Code First Migrations with an existing database](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/migrations/existing-database)
+- [Code First Data Annotations](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations)
+- [Understanding Migrations, Snapshots, and Synchronization](https://ardalis.com/entity-framework-core-understanding-migrations-snapshots-synchronization/)
+
+Steps needed to have a .NET Console Application read secrets.json in Visual Studio\
+https://stackoverflow.com/questions/74044350/steps-needed-to-have-a-net-console-application-read-secrets-json-in-visual-stud
+
+You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see
+[Scaffolding (Reverse Engineering)](https://learn.microsoft.com/en-us/ef/core/managing-schemas/scaffolding)
+```powershell
+PM> dotnet-ef dbcontext scaffold "Server=localhost;Database=CommonData;Trusted_Connection=true;TrustServerCertificate=true;" Microsoft.EntityFrameworkCore.SqlServer --context-dir Data --output-dir Models
+```
+## Packages Upgrade
+
+Microsoft.EntityFrameworkCore 8.0.3 - update
+```
+ Microsoft.EntityFrameworkCore.Abstractions (>= 8.0.3)
+ Microsoft.EntityFrameworkCore.Analyzers (>= 8.0.3)
+ Microsoft.Extensions.Caching.Memory (>= 8.0.0)
+ | Microsoft.Extensions.Caching.Abstractions (>= 8.0.0)
+ | Microsoft.Extensions.DependencyInjection.Abstractions (>= 8.0.0)
+ | Microsoft.Extensions.Logging.Abstractions (>= 8.0.0)
+ | Microsoft.Extensions.Options (>= 8.0.0)
+ | Microsoft.Extensions.Primitives (>= 8.0.0)
+ Microsoft.Extensions.Logging (>= 8.0.0)
+ | Microsoft.Extensions.DependencyInjection (>= 8.0.0)
+ | Microsoft.Extensions.Logging.Abstractions (>= 8.0.0)
+ | Microsoft.Extensions.Options (>= 8.0.0)
+```
+
+Microsoft.EntityFrameworkCore.Relational 8.0.3 - update
+```
+ Microsoft.EntityFrameworkCore (>= 8.0.3)
+ Microsoft.Extensions.Configuration.Abstractions (>= 8.0.0)
+ | Microsoft.Extensions.Primitives (>= 8.0.0)
+```
+
+Microsoft.EntityFrameworkCore.Design 8.0.3
+```
+ Humanizer.Core (>= 2.14.1)
+ Microsoft.CodeAnalysis.CSharp.Workspaces (>= 4.5.0) => update: 4.9.2
+ | Humanizer.Core (>= 2.14.1)
+ | Microsoft.CodeAnalysis.Common (= 4.9.2)
+ | | Microsoft.CodeAnalysis.Analyzers (>= 3.3.4)
+ | | System.Collections.Immutable (>= 8.0.0)
+ | | System.Reflection.Metadata (>= 8.0.0)
+ | |  System.Collections.Immutable (>= 8.0.0)
+ | | System.Runtime.CompilerServices.Unsafe (>= 6.0.0)
+ | Microsoft.CodeAnalysis.CSharp (= 4.9.2)
+ | Microsoft.CodeAnalysis.Workspaces.Common (= 4.9.2)
+ | | Microsoft.CodeAnalysis.Common (= 4.9.2)
+ | | | Microsoft.CodeAnalysis.Analyzers (>= 3.3.4)
+ | | | System.Collections.Immutable (>= 8.0.0)
+ | | | System.Reflection.Metadata (>= 8.0.0)
+ | | | System.Runtime.CompilerServices.Unsafe (>= 6.0.0)
+ Microsoft.EntityFrameworkCore.Relational (>= 8.0.3)
+ Microsoft.Extensions.DependencyModel (>= 8.0.0)
+ Mono.TextTemplating (>= 2.2.1)
+```
+
+Microsoft.EntityFrameworkCore.Tools 8.0.3 - update
+```
+ Microsoft.EntityFrameworkCore.Design (>= 8.0.3) => 8.0.3
+```
+
+Microsoft.EntityFrameworkCore.Sqlite 8.0.3 - update
+```
+ Microsoft.EntityFrameworkCore.Sqlite.Core (>= 8.0.3)
+ | Microsoft.Data.Sqlite.Core (>= 8.0.3)
+ | | SQLitePCLRaw.core (>= 2.1.6)
+ | Microsoft.EntityFrameworkCore.Relational (>= 8.0.3)
+ | Microsoft.Extensions.DependencyModel (>= 8.0.0)
+ | | System.Text.Encodings.Web (>= 8.0.0)
+ | | System.Text.Json (>= 8.0.0)           => update: 8.0.1
+ SQLitePCLRaw.bundle_e_sqlite3 (>= 2.1.6)
+ | SQLitePCLRaw.lib.e_sqlite3 (>= 2.1.8)
+ | SQLitePCLRaw.provider.e_sqlite3 (>= 2.1.8)
+```
+
+Microsoft.EntityFrameworkCore.SqlServer 8.0.3 - update
+```
+ Microsoft.Data.SqlClient (>= 5.1.5)
+ Microsoft.EntityFrameworkCore.Relational (>= 8.0.3)
+```
