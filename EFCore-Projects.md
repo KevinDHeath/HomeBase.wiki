@@ -41,7 +41,16 @@ The JSON files in the `Data\Seed` folder are used during the create process to a
 
 There is a very large flat file in the `Data` sub-folder that contains *all* the US Postcodes, it can be
 used to replace the seeded data if necessary.\
-**Important**: The `Postcodes` table must be cleared before importing this file.
+*Important*: The `Postcodes` table must be cleared before importing this file.\
+For more information on importing see [SQLiteStudio Import](https://github.com/pawelsalawa/sqlitestudio/wiki/CsvImport).
+
+Use the following options when importing:
+- Data source type: `Flat file (csv)`
+- Input file: `[repo location]\src\EFCore\Database.Address\Data`
+- Text encoding: `UTF-8`
+- Ignore errors: `False`
+- First line represents column names: `True`
+- Column separator: `\t (tab)`
 
 To test the data has been populated correctly use the following SQL scripts:
 ```sql
@@ -77,8 +86,8 @@ dotnet-ef migrations remove # removes the latest migration
  v3.4.4 *or higher* installed.
 
 Because the Company and Person data cannot be automatically seeded due to them having a `owns one` relationship to Address,
-the data must be imported directly into the database tables using the tab-delimited files supplied in the `Data` sub-folder.\
-See [SQLiteStudio Import](https://github.com/pawelsalawa/sqlitestudio/wiki/CsvImport) for more information.
+the data must be imported directly into the database tables using the tab-delimited files supplied in the `Data` sub-folder.
+For more information see [SQLiteStudio Import](https://github.com/pawelsalawa/sqlitestudio/wiki/CsvImport).
 
 Use the following options when importing:
 - Data source type: `Flat file (csv)`
@@ -163,6 +172,3 @@ The connection string to access the database is stored in `appsettings.json`.
 
 - [Get started with Swashbuckle and ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle)
 - [Safe storage of app secrets in development in ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets)
-- [Using multiple appsettings.json files in .NET](https://dev.to/rogeliogamez92/using-multiple-appsettingsjson-to-release-to-different-platforms-in-dotnet-2554)
-
-
