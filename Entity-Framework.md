@@ -1,25 +1,28 @@
 [Entity Framework Core tools reference](https://learn.microsoft.com/en-us/ef/core/cli/dotnet)
 
-In Windows explorer select the folder to execute the commands in and press `CTRL right mouse` button > `Open in Terminal`\
+> In Windows explorer select the folder to execute the commands in and press `CTRL+right mouse` button > `Open in Terminal`\
 This starts a `PowerShell` session in that folder.
 
 To install or update the [Entity Framework Core tools](https://www.nuget.org/packages/dotnet-ef) package as a global .NET tool
-use the following `powershell` commands:
-
+use:
 ```powershell
 dotnet tool list --global
-dotnet tool install --global dotnet-ef
+dotnet tool install --global dotnet-ef # install the latest stable version
 --or--
-dotnet tool update --global dotnet-ef
+dotnet tool update --global dotnet-ef  # update to the latest stable version
 
+dotnet-ef # displays the current version
 dotnet ef -help
 dotnet-ef database --help
 dotnet-ef dbcontext --help
 dotnet-ef dbcontext scaffold --help
 dotnet-ef migrations --help
 ```
+[Design-time DbContext Creation](https://learn.microsoft.com/en-us/ef/core/cli/dbcontext-creation)\
+[Using a Separate Migrations Project](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/projects)\
+[Understanding Migrations, Snapshots, and Synchronization](https://ardalis.com/entity-framework-core-understanding-migrations-snapshots-synchronization/)
 
-To create a migration:
+To create a migration use:
 ```powershell
 cd [EFCore\Database.Full]
 dotnet-ef migrations add InitialCreate
@@ -42,13 +45,12 @@ _context.ChangeTracker.DebugView.LongView // (or ShortView)
 [Migrations Overview](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations)\
 [Creating and Configuring a Model](https://learn.microsoft.com/en-us/ef/core/modeling/)\
 [Code First Migrations with an existing database](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/migrations/existing-database)\
-[Code First Data Annotations](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations)\
-[Understanding Migrations, Snapshots, and Synchronization](https://ardalis.com/entity-framework-core-understanding-migrations-snapshots-synchronization/)
+[Code First Data Annotations](https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/data-annotations)
 
 You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see
 [Scaffolding (Reverse Engineering)](https://learn.microsoft.com/en-us/ef/core/managing-schemas/scaffolding)
 ```powershell
-PM> dotnet-ef dbcontext scaffold "Server=localhost;Database=CommonData;Trusted_Connection=true;TrustServerCertificate=true;" Microsoft.EntityFrameworkCore.SqlServer --context-dir Data --output-dir Models
+dotnet-ef dbcontext scaffold "Server=localhost;Database=CommonData;Trusted_Connection=true;TrustServerCertificate=true;" Microsoft.EntityFrameworkCore.SqlServer --context-dir Data --output-dir Models
 ```
 
 </details>
