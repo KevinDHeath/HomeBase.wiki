@@ -7,9 +7,9 @@ To install or update the [Entity Framework Core tools](https://www.nuget.org/pac
 use:
 ```powershell
 dotnet tool list --global
-dotnet tool install --global dotnet-ef # install the latest stable version
+dotnet tool install --global dotnet-ef # installs the latest stable version
 --or--
-dotnet tool update --global dotnet-ef  # update to the latest stable version
+dotnet tool update --global dotnet-ef  # updates to the latest stable version
 
 dotnet-ef # displays the current version
 dotnet ef -help
@@ -21,15 +21,6 @@ dotnet-ef migrations --help
 [Design-time DbContext Creation](https://learn.microsoft.com/en-us/ef/core/cli/dbcontext-creation)\
 [Using a Separate Migrations Project](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/projects)\
 [Understanding Migrations, Snapshots, and Synchronization](https://ardalis.com/entity-framework-core-understanding-migrations-snapshots-synchronization/)
-
-To create a migration use:
-```powershell
-cd [EFCore\Database.Full]
-dotnet-ef migrations add InitialCreate
-dotnet-ef database update
---or--
-dotnet-ef migrations remove
-```
 
 <details><summary>Change Tracking</summary>
 

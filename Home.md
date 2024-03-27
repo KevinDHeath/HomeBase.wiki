@@ -1,13 +1,10 @@
-[Customize the build by folder](https://learn.microsoft.com/en-us/visualstudio/msbuild/customize-by-directory)\
-[Central Package Management](https://learn.microsoft.com/en-us/nuget/consume-packages/central-package-management)
+Learn about the [Data projects](Common-Data-Projects)
 
-Learn about the [Common Data projects](Common-Data-Projects)
-
-Learn about the [EFCore projects](EFCore-Projects)
-
-Learn about the [MVVM projects](MVVM-Projects)
-
+Learn about the [EFCore projects](EFCore-Projects)\
 Learn about the [Entity framework](Entity-Framework)
+
+Learn about the [MVVM projects](MVVM-Projects)\
+Learn about the [MVVM toolkit](MVVM-Toolkit)
 
 ---
 

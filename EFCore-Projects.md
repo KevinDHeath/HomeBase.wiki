@@ -15,42 +15,6 @@ This folder contains the SQL scripts and data files used to define and populate 
 <tr><td>USProvinces.json</td><td>USProvinces.txt</td><td>Flat File</td><td>Scripts/Provinces.sql</td></tr>
 </table>
 
-<details><summary>Importing to a SQL Server database</summary>
-
-> The following Tasks rely on having [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
- v17.3 or higher installed.
-
-If the table doesn't already exist in the target database, create it using the SQL script provided, otherwise clear the contents using:\
-```TRUNCATE TABLE [table name];```
-
----
-Use Tasks > Import **Flat File** to load a text file *preserving NULL values* to a new table named *[table name]*_temp\
-[Import Flat File to SQL Wizard](https://learn.microsoft.com/en-us/sql/relational-databases/import-export/import-flat-file-wizard)
-
-Make sure that the column data types are set correctly:
-
-Companies:\
-  `Address_Postode: nvarchar(20)`\
-  `NaicsCode: nvarchar(20)`
- 
-People:\
-  `Address_Postode: nvarchar(20)`
-
-Then copy the data from the generated temporary table to the actual table:\
-```INSERT INTO [table name] SELECT * FROM [table name_temp];```
-
-Finally, remove the temporary table\
-```DROP TABLE [table name]_temp;```
-
----
-Use Tasks > Import **Data** to load a text file with *no NULL values* directly into the table.\
-[SQL Server Import and Export Wizard](https://learn.microsoft.com/en-us/sql/integration-services/import-export-data/import-and-export-data-with-the-sql-server-import-and-export-wizard)
-- Data Source: Flat File Source
-- Destination: SQL Server Native Client 11.0
----
-
-</details>
-
 ## EFCore.Database.Address
 Contains the Address context code to create and populate a database with the necessary tables and indexes for Address data.\
 This builds the migrations to update an EFCore SQLite Address database using `Common.Data.SQLite`
@@ -72,7 +36,10 @@ dotnet-ef migrations remove # removes the latest migration
 ~~~
 The JSON files in the `Data\Seed` folder are used during the create process to automatically seed the data in the tables.
 
-> Note: There is a very large flat file in the `Data` sub-folder that contains *all* the US Postcodes, it can be
+> The following Tasks rely on having [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio/releases)
+ v3.4.4 *or higher* installed.
+
+There is a very large flat file in the `Data` sub-folder that contains *all* the US Postcodes, it can be
 used to replace the seeded data if necessary.\
 **Important**: The `Postcodes` table must be cleared before importing this file.
 
@@ -105,6 +72,9 @@ dotnet-ef database update   # applies the latest migration
 -or-
 dotnet-ef migrations remove # removes the latest migration
 ~~~
+
+> The following Tasks rely on having [SQLite Studio](https://github.com/pawelsalawa/sqlitestudio/releases)
+ v3.4.4 *or higher* installed.
 
 Because the Company and Person data cannot be automatically seeded due to them having a `owns one` relationship to Address,
 the data must be imported directly into the database tables using the tab-delimited files supplied in the `Data` sub-folder.\
@@ -143,9 +113,43 @@ dotnet-ef migrations remove # removes the latest migration
 ```
 The JSON files in the `Data\Seed` folder are used during the migration process to automatically seed the data in the tables.
 
+> The following Tasks rely on having [SQL Server Management Studio (SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
+ v17.3 *or higher* installed.
+
 Because the Company and Person data cannot be automatically seeded due to them having a `owns one` relationship to Address,
-the data must be imported directly into the database tables using the tab-delimited files. Please see the
-[EFCore Data > Importing to a SQL Server database](#efcore-data) section for instructions on importing flat-file data.
+the data must be imported directly into the database tables using the tab-delimited files.
+
+<details><summary>Importing data to a SQL Server database</summary>
+
+If the table doesn't already exist in the target database, create it using the SQL script provided, otherwise clear the contents using:\
+```TRUNCATE TABLE [table name];```
+
+---
+Use Tasks > Import **Flat File** to load a text file *preserving NULL values* to a new table named *[table name]*_temp\
+[Import Flat File to SQL Wizard](https://learn.microsoft.com/en-us/sql/relational-databases/import-export/import-flat-file-wizard)
+
+Make sure that the column data types are set correctly:
+
+Companies:\
+  `Address_Postode: nvarchar(20)`\
+  `NaicsCode: nvarchar(20)`
+ 
+People:\
+  `Address_Postode: nvarchar(20)`
+
+Then copy the data from the generated temporary table to the actual table:\
+```INSERT INTO [table name] SELECT * FROM [table name_temp];```
+
+Finally, remove the temporary table\
+```DROP TABLE [table name]_temp;```
+
+---
+Use Tasks > Import **Data** to load a text file with *no NULL values* directly into the table.\
+[SQL Server Import and Export Wizard](https://learn.microsoft.com/en-us/sql/integration-services/import-export-data/import-and-export-data-with-the-sql-server-import-and-export-wizard)
+- Data Source: Flat File Source
+- Destination: SQL Server Native Client 11.0
+
+</details>
 
 ---
 

@@ -4,17 +4,17 @@
 This provides the Data Stores and View Models for the available entities.
 
 There are multiple options for the data source:
-- SQLite databases _(default)_
 - Api using Entity Framework
-- SQL database
 - Json embedded files
+- SQL database
+- SQLite databases *(default)*
 
 The data source is set in the `ServiceProviderHelper` class by changing the `global using` statement.
-
-- [Announcing .NET Community Toolkit 8.2](https://devblogs.microsoft.com/dotnet/announcing-the-dotnet-community-toolkit-820/)\
-[Announcing .NET Community Toolkit 8.1](https://devblogs.microsoft.com/dotnet/announcing-the-dotnet-community-toolkit-810/)\
-[Announcing .NET Community Toolkit 8.0](https://devblogs.microsoft.com/dotnet/announcing-the-dotnet-community-toolkit-800/)
 
 ## MVVM Wpf
 
 The connection strings and endpoints are set in the MVVM.Wpf `appsettings.json` file.
+
+---
+- [Master the Basics of MVVM for Building WPF Applications](https://intellitect.com/blog/getting-started-model-view-viewmodel-mvvm-pattern-using-windows-presentation-framework-wpf/)\
+[Code examples](https://github.com/Keboo/MaterialDesignInXaml.Examples/tree/master/MVVM)
