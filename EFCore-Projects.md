@@ -21,7 +21,7 @@ This builds the migrations to update an EFCore SQLite Address database using `Co
 
 <details><summary>Building a database</summary>
 
-> If the database file does not exist it is created in the `Data` subfolder, the default name of the database file is `AddressData.db`\
+> 📝 If the database file does not exist it is created in the `Data` subfolder, the default name of the database file is `AddressData.db`\
 See [Common.Data.SQLite](Common-Data-Projects#commondatasqlite) for instructions on using a different database file name.
 
 To create the Address database, start a `PowerShell` session and run the following commands:
@@ -43,7 +43,6 @@ There is a very large flat file in the `Data` sub-folder that contains *all* the
 used to replace the seeded data if necessary. For more information on importing see
 [SQLiteStudio Import](https://github.com/pawelsalawa/sqlitestudio/wiki/CsvImport).
 > *Important*: The `Postcodes` table must be cleared before importing this file.
-
 
 Use the following options when importing:
 - Data source type: `Flat file (csv)`
@@ -69,7 +68,7 @@ This builds the migrations to update an EFCore SQLite Entity database using `Com
 
 <details><summary>Building a database</summary>
 
-> If the database file does not exist it is created in the `Data` subfolder, the default name of the database file is `EntityData.db`\
+> 📝 If the database file does not exist it is created in the `Data` subfolder, the default name of the database file is `EntityData.db`\
 See [Common.Data.SQLite](Common-Data-Projects#commondatasqlite) for instructions on using a different database file name.
 
 To create the Entity database, start a `PowerShell` session and run the following commands:
@@ -109,7 +108,7 @@ This builds the migrations to update an EFCore Sql Server database using `Common
 
 <details><summary>Populating a database</summary>
 
-> **Important:** The database *must exist* before any migrations are generated, the default name of the database is `EFCommonData`\
+> ⚠️ The database *must exist* before any migrations are generated, the default name of the database is `EFCommonData`\
 See [Common.Data.SqlServer](Common-Data-Projects#commondatasqlserver) for instructions on using a different database name.
 
 To generate a migration, start a `PowerShell` session and run the following commands:
