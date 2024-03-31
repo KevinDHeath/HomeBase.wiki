@@ -55,8 +55,8 @@ Use the following options when importing:
 To test the data has been populated correctly use the following SQL scripts:
 ```sql
 SELECT [County] FROM [Postcodes] WHERE [Province]='FL' GROUP BY [County] ORDER BY [County]
-SELECT [City] FROM [Postcodes] WHERE [Province]='FL' AND [County]='seminole' GROUP BY [City] ORDER BY [City]
-SELECT [Code] FROM [Postcodes] WHERE [Province]='FL' AND [County]='seminole' AND [City]='lake mary' ORDER BY [Code]
+SELECT [City] FROM [Postcodes] WHERE [Province]='FL' AND [County]='brevard' GROUP BY [City] ORDER BY [City]
+SELECT [Code] FROM [Postcodes] WHERE [Province]='FL' AND [County]='brevard' AND [City]='melbourne' ORDER BY [Code]
 ```
 ---
 
