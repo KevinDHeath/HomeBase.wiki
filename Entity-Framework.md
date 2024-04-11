@@ -48,75 +48,107 @@ dotnet-ef dbcontext scaffold "Server=localhost;Database=CommonData;Trusted_Conne
 
 <details><summary>Packages Upgrade</summary>
 
-Microsoft.EntityFrameworkCore 8.0.3 - update
+\
+*Entity Framework 8.0.4*
+
+Microsoft.EntityFrameworkCore.Design - *update*
 ```
- Microsoft.EntityFrameworkCore.Abstractions (>= 8.0.3)
- Microsoft.EntityFrameworkCore.Analyzers (>= 8.0.3)
- Microsoft.Extensions.Caching.Memory (>= 8.0.0)
- | Microsoft.Extensions.Caching.Abstractions (>= 8.0.0)
- | Microsoft.Extensions.DependencyInjection.Abstractions (>= 8.0.0)
- | Microsoft.Extensions.Logging.Abstractions (>= 8.0.0)
- | Microsoft.Extensions.Options (>= 8.0.0)
- | Microsoft.Extensions.Primitives (>= 8.0.0)
- Microsoft.Extensions.Logging (>= 8.0.0)
- | Microsoft.Extensions.DependencyInjection (>= 8.0.0)
- | Microsoft.Extensions.Logging.Abstractions (>= 8.0.0)
- | Microsoft.Extensions.Options (>= 8.0.0)
+Humanizer.Core (>= 2.14.1)
+Microsoft.CodeAnalysis.CSharp.Workspaces (>= 4.5.0)
+Microsoft.EntityFrameworkCore.Relational (>= 8.0.4)
+Microsoft.Extensions.DependencyModel (>= 8.0.0)
+Mono.TextTemplating (>= 2.2.1)
+| System.CodeDom (>= 5.0.0)
 ```
 
-Microsoft.EntityFrameworkCore.Relational 8.0.3 - update
+Microsoft.EntityFrameworkCore.Relational
 ```
- Microsoft.EntityFrameworkCore (>= 8.0.3)
- Microsoft.Extensions.Configuration.Abstractions (>= 8.0.0)
- | Microsoft.Extensions.Primitives (>= 8.0.0)
-```
-
-Microsoft.EntityFrameworkCore.Design 8.0.3
-```
- Humanizer.Core (>= 2.14.1)
- Microsoft.CodeAnalysis.CSharp.Workspaces (>= 4.5.0) => update: 4.9.2
- | Humanizer.Core (>= 2.14.1)
- | Microsoft.CodeAnalysis.Common (= 4.9.2)
- | | Microsoft.CodeAnalysis.Analyzers (>= 3.3.4)
- | | System.Collections.Immutable (>= 8.0.0)
- | | System.Reflection.Metadata (>= 8.0.0)
- | |  System.Collections.Immutable (>= 8.0.0)
- | | System.Runtime.CompilerServices.Unsafe (>= 6.0.0)
- | Microsoft.CodeAnalysis.CSharp (= 4.9.2)
- | Microsoft.CodeAnalysis.Workspaces.Common (= 4.9.2)
- | | Microsoft.CodeAnalysis.Common (= 4.9.2)
- | | | Microsoft.CodeAnalysis.Analyzers (>= 3.3.4)
- | | | System.Collections.Immutable (>= 8.0.0)
- | | | System.Reflection.Metadata (>= 8.0.0)
- | | | System.Runtime.CompilerServices.Unsafe (>= 6.0.0)
- Microsoft.EntityFrameworkCore.Relational (>= 8.0.3)
- Microsoft.Extensions.DependencyModel (>= 8.0.0)
- Mono.TextTemplating (>= 2.2.1)
+Microsoft.EntityFrameworkCore (>= 8.0.4)
+Microsoft.Extensions.Configuration.Abstractions (>= 8.0.0)
 ```
 
-Microsoft.EntityFrameworkCore.Tools 8.0.3 - update
+Microsoft.EntityFrameworkCore
 ```
- Microsoft.EntityFrameworkCore.Design (>= 8.0.3) => 8.0.3
-```
-
-Microsoft.EntityFrameworkCore.Sqlite 8.0.3 - update
-```
- Microsoft.EntityFrameworkCore.Sqlite.Core (>= 8.0.3)
- | Microsoft.Data.Sqlite.Core (>= 8.0.3)
- | | SQLitePCLRaw.core (>= 2.1.6)
- | Microsoft.EntityFrameworkCore.Relational (>= 8.0.3)
- | Microsoft.Extensions.DependencyModel (>= 8.0.0)
- | | System.Text.Encodings.Web (>= 8.0.0)
- | | System.Text.Json (>= 8.0.0)           => update: 8.0.1
- SQLitePCLRaw.bundle_e_sqlite3 (>= 2.1.6)
- | SQLitePCLRaw.lib.e_sqlite3 (>= 2.1.8)
- | SQLitePCLRaw.provider.e_sqlite3 (>= 2.1.8)
+Microsoft.EntityFrameworkCore.Abstractions (>= 8.0.4)
+Microsoft.EntityFrameworkCore.Analyzers (>= 8.0.4)
+Microsoft.Extensions.Caching.Memory (>= 8.0.0)
+Microsoft.Extensions.Logging (>= 8.0.0)
 ```
 
-Microsoft.EntityFrameworkCore.SqlServer 8.0.3 - update
+Microsoft.EntityFrameworkCore.Tools - *update*
 ```
- Microsoft.Data.SqlClient (>= 5.1.5)
- Microsoft.EntityFrameworkCore.Relational (>= 8.0.3)
+Microsoft.EntityFrameworkCore.Design (>= 8.0.4)
+```
+
+Microsoft.EntityFrameworkCore.Sqlite - *update*
+```
+Microsoft.EntityFrameworkCore.Sqlite.Core (>= 8.0.4)
+SQLitePCLRaw.bundle_e_sqlite3 (>= 2.1.6)
+```
+Microsoft.EntityFrameworkCore.Sqlite.Core
+```
+Microsoft.Data.Sqlite.Core (>= 8.0.4)
+| SQLitePCLRaw.core (>= 2.1.6)
+Microsoft.EntityFrameworkCore.Relational (>= 8.0.4)
+Microsoft.Extensions.DependencyModel (>= 8.0.0)
+```
+
+Microsoft.EntityFrameworkCore.SqlServer - *update*
+```
+Microsoft.Data.SqlClient (>= 5.1.5)
+| Azure.Identity (>= 1.10.3)
+| Microsoft.Data.SqlClient.SNI.runtime (>= 5.2.0)
+| Microsoft.Identity.Client (>= 4.56.0)
+| Microsoft.IdentityModel.JsonWebTokens (>= 6.35.0)
+| Microsoft.IdentityModel.Protocols.OpenIdConnect (>= 6.35.0)
+| Microsoft.SqlServer.Server (>= 1.0.0)
+| System.Configuration.ConfigurationManager (>= 8.0.0)
+| System.Runtime.Caching (>= 8.0.0)
+Microsoft.EntityFrameworkCore.Relational (>= 8.0.4)
+```
+
+*Dependencies:*
+```
+Microsoft.CodeAnalysis.CSharp.Workspaces (>= 4.5.0)
+| Humanizer.Core (>= 2.14.1)
+| Microsoft.CodeAnalysis.Common (= 4.9.2)
+| | Microsoft.CodeAnalysis.Analyzers (>= 3.3.4)
+| | System.Collections.Immutable (>= 8.0.0)
+| | System.Reflection.Metadata (>= 8.0.0)
+| |  System.Collections.Immutable (>= 8.0.0)
+| | System.Runtime.CompilerServices.Unsafe (>= 6.0.0)
+| Microsoft.CodeAnalysis.CSharp (= 4.9.2)
+| Microsoft.CodeAnalysis.Workspaces.Common (= 4.9.2)
+| | Microsoft.CodeAnalysis.Common (= 4.9.2)
+| | | Microsoft.CodeAnalysis.Analyzers (>= 3.3.4)
+| | | System.Collections.Immutable (>= 8.0.0)
+| | | System.Reflection.Metadata (>= 8.0.0)
+| | | System.Runtime.CompilerServices.Unsafe (>= 6.0.0)
+
+Microsoft.Extensions.Caching.Memory (>= 8.0.0)
+| Microsoft.Extensions.Caching.Abstractions (>= 8.0.0)
+| Microsoft.Extensions.DependencyInjection.Abstractions (>= 8.0.0)
+| Microsoft.Extensions.Logging.Abstractions (>= 8.0.0)
+| Microsoft.Extensions.Options (>= 8.0.0)
+| Microsoft.Extensions.Primitives (>= 8.0.0)
+
+Microsoft.Extensions.Configuration.Abstractions (>= 8.0.0)
+| Microsoft.Extensions.Primitives (>= 8.0.0)
+
+Microsoft.Extensions.DependencyModel
+| System.Text.Encodings.Web (>= 8.0.0)
+| System.Text.Json (>= 8.0.0)
+
+Microsoft.Extensions.Logging (>= 8.0.0)
+| Microsoft.Extensions.DependencyInjection (>= 8.0.0)
+| Microsoft.Extensions.Logging.Abstractions (>= 8.0.0)
+| Microsoft.Extensions.Options (>= 8.0.0)
+
+SQLitePCLRaw.bundle_e_sqlite3 (>= 2.1.6)
+| SQLitePCLRaw.lib.e_sqlite3 (>= 2.1.8)
+| SQLitePCLRaw.provider.e_sqlite3 (>= 2.1.8)
+| | SQLitePCLRaw.core (>= 2.1.6)
+| | | System.Memory (>= 4.5.3)
 ```
 
 </details>
