@@ -49,13 +49,13 @@ dotnet-ef dbcontext scaffold "Server=localhost;Database=CommonData;Trusted_Conne
 <details><summary>Packages Upgrade</summary>
 
 \
-*Entity Framework 8.0.4*
+*Entity Framework 8.0.6*
 
 Microsoft.EntityFrameworkCore.Design - *update*
 ```
 Humanizer.Core (>= 2.14.1)
 Microsoft.CodeAnalysis.CSharp.Workspaces (>= 4.5.0)
-Microsoft.EntityFrameworkCore.Relational (>= 8.0.4)
+Microsoft.EntityFrameworkCore.Relational (>= 8.0.6)
 Microsoft.Extensions.DependencyModel (>= 8.0.0)
 Mono.TextTemplating (>= 2.2.1)
 | System.CodeDom (>= 5.0.0)
@@ -63,48 +63,48 @@ Mono.TextTemplating (>= 2.2.1)
 
 Microsoft.EntityFrameworkCore.Relational
 ```
-Microsoft.EntityFrameworkCore (>= 8.0.4)
+Microsoft.EntityFrameworkCore (>= 8.0.6)
 Microsoft.Extensions.Configuration.Abstractions (>= 8.0.0)
 ```
 
 Microsoft.EntityFrameworkCore
 ```
-Microsoft.EntityFrameworkCore.Abstractions (>= 8.0.4)
-Microsoft.EntityFrameworkCore.Analyzers (>= 8.0.4)
+Microsoft.EntityFrameworkCore.Abstractions (>= 8.0.6)
+Microsoft.EntityFrameworkCore.Analyzers (>= 8.0.6)
 Microsoft.Extensions.Caching.Memory (>= 8.0.0)
 Microsoft.Extensions.Logging (>= 8.0.0)
 ```
 
 Microsoft.EntityFrameworkCore.Tools - *update*
 ```
-Microsoft.EntityFrameworkCore.Design (>= 8.0.4)
+Microsoft.EntityFrameworkCore.Design (>= 8.0.6)
 ```
 
 Microsoft.EntityFrameworkCore.Sqlite - *update*
 ```
-Microsoft.EntityFrameworkCore.Sqlite.Core (>= 8.0.4)
+Microsoft.EntityFrameworkCore.Sqlite.Core (>= 8.0.6)
 SQLitePCLRaw.bundle_e_sqlite3 (>= 2.1.6)
 ```
 Microsoft.EntityFrameworkCore.Sqlite.Core
 ```
-Microsoft.Data.Sqlite.Core (>= 8.0.4)
+Microsoft.Data.Sqlite.Core (>= 8.0.6)
 | SQLitePCLRaw.core (>= 2.1.6)
-Microsoft.EntityFrameworkCore.Relational (>= 8.0.4)
+Microsoft.EntityFrameworkCore.Relational (>= 8.0.6)
 Microsoft.Extensions.DependencyModel (>= 8.0.0)
 ```
 
 Microsoft.EntityFrameworkCore.SqlServer - *update*
 ```
-Microsoft.Data.SqlClient (>= 5.1.5)
+Microsoft.Data.SqlClient (>= 5.2.1)
 | Azure.Identity (>= 1.10.3)
 | Microsoft.Data.SqlClient.SNI.runtime (>= 5.2.0)
-| Microsoft.Identity.Client (>= 4.56.0)
+| Microsoft.Identity.Client (>= 4.61.3)
 | Microsoft.IdentityModel.JsonWebTokens (>= 6.35.0)
 | Microsoft.IdentityModel.Protocols.OpenIdConnect (>= 6.35.0)
 | Microsoft.SqlServer.Server (>= 1.0.0)
 | System.Configuration.ConfigurationManager (>= 8.0.0)
 | System.Runtime.Caching (>= 8.0.0)
-Microsoft.EntityFrameworkCore.Relational (>= 8.0.4)
+Microsoft.EntityFrameworkCore.Relational (>= 8.0.6)
 ```
 
 *Dependencies:*
