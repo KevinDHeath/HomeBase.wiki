@@ -1,6 +1,7 @@
 The MVVM Toolkit is maintained and published by Microsoft, and part of the .NET Foundation.
 
 - [Introduction to the MVVM Toolkit](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/)
+- [Announcing .NET Community Toolkit 8.3](https://devblogs.microsoft.com/dotnet/announcing-the-dotnet-community-toolkit-830/)
 - [Announcing .NET Community Toolkit 8.2](https://devblogs.microsoft.com/dotnet/announcing-the-dotnet-community-toolkit-820/)
 - [Announcing .NET Community Toolkit 8.1](https://devblogs.microsoft.com/dotnet/announcing-the-dotnet-community-toolkit-810/)
 
